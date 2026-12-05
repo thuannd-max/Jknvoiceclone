@@ -1,23 +1,17 @@
 # JKN VOICE STUDIO
 
-Ứng dụng tạo giọng và voice cloning local cho Windows x64. Đây là kho phát hành bộ cài; mã nguồn và công cụ cấp key được giữ riêng.
+Kho phát hành bộ cài Windows x64. Mã nguồn, công cụ cấp mã và khóa ký được giữ riêng.
 
-[Tải bộ cài mới nhất](https://github.com/thuannd-max/Jknvoiceclone/releases/latest)
+[Tải bản mới nhất](https://github.com/thuannd-max/Jknvoiceclone/releases/latest)
 
-## Cài đặt và cập nhật
+**Cài mới:** tải **Full.exe**. **Đã cài ứng dụng:** đóng app và chạy **Update.exe** vào đúng thư mục cài; model, bản quyền và dữ liệu được giữ. Không tải Source code để cài app.
 
-- **Máy mới:** tải file `Lite.exe`. Không cần cài Python riêng. Sau kích hoạt, chọn model có sẵn hoặc chủ động tải khoảng 4,89 GB model.
-- **Máy đã cài:** tải `Update.exe`, đóng app và chọn đúng thư mục đang cài. Model, kích hoạt và dữ liệu được giữ lại.
-- **Từ bản 1.4.1:** trong app chọn **Bản quyền & Cập nhật → Kiểm tra bản mới → Tải cập nhật → Cài bản cập nhật**. Bản cũ cần cài Update 1.4.1 một lần để kết nối kênh GitHub.
+Full 1.5.0 có sẵn Supertonic 3 và 10 giọng, tạo tiếng Việt/Anh offline sau kích hoạt. Không cần Python/FFmpeg riêng. OmniVoice/Whisper thiết lập riêng khi cần nhân bản từ audio.
 
-Tải bộ cài trong **Releases**, không dùng mục Source code để cài app. Windows 10/11 x64, khuyến nghị RAM 16 GB. Bộ cài CPU, không kèm CUDA. Tạo giọng và Whisper chạy offline sau thiết lập; Google Docs và cập nhật cần Internet.
+**Kích hoạt qua tệp/email:** khách nhập tên/email, lưu .jkn-request và gửi đến thuannd@atomisystems.com. Chủ app duyệt và trả .jkn-license hoặc mã dài JKN1./JKN2.; khách chọn tệp/dán mã và Kích hoạt. Không cần máy chủ. Email hai bên tự bấm Gửi; không có OTP hoặc xác nhận tự động. Key ngắn JKN- cần dịch vụ riêng.
 
-## Kích hoạt
+**1.5.0:** Nghe thử/Sử dụng trong Giọng của tôi; AI Model Manager cho Supertonic 3/2; xuất MP3 và giữ WAV; Expand thử nghiệm để nhập không có giới hạn ký tự cố định, tự chia phần khi tạo giọng. RAM, đĩa, thời gian và định dạng audio vẫn có giới hạn thực tế.
 
-Khách có key: dán vào **Tôi đã có key**. Chưa có key: dùng nút gửi yêu cầu tới **thuannd@atomisystems.com** trong app. Key ngắn cần dịch vụ kích hoạt của nhà phát hành; mã đã cấp theo máy dùng offline.
+Từ 1.4.1 có thể kiểm tra/tải/cài bản mới trong Bản quyền & Cập nhật. App xác minh chữ ký JKN và SHA256 trước khi cài. Máy dùng bản 1.5.0 thử trước có thể chạy trực tiếp Update mới để thay bản cũ.
 
-## Kiểm tra bản tải
-
-Ứng dụng xác minh chữ ký JKN của thông tin cập nhật và SHA256 của bộ cài. `SHA256SUMS.txt` đi kèm mỗi bản phát hành. Hiện chưa có chứng thư Authenticode cho EXE.
-
-Bản thử nghiệm cá nhân. Model OmniVoice có điều kiện phi thương mại; tokenizer có giấy phép riêng. Tách tải model không thay thế quyền thương mại. Các giấy phép thư viện nằm trong THIRD_PARTY của bản cài.
+Windows 10/11 x64; CPU, chưa kèm CUDA. Chưa có Authenticode. Supertonic code MIT, trọng số OpenRAIL-M có điều kiện sử dụng/phân phối. OmniVoice/tokenizer có điều kiện thương mại riêng. Đọc THIRD_PARTY và giấy phép model đi kèm; kích hoạt app không thay quyền model.
