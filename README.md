@@ -8,7 +8,7 @@ Kho phát hành bộ cài Windows x64. Mã nguồn, công cụ cấp mã và kh�
 
 Full 1.5.0 có sẵn Supertonic 3 và 10 giọng, tạo tiếng Việt/Anh offline sau kích hoạt. Không cần Python/FFmpeg riêng. OmniVoice/Whisper thiết lập riêng khi cần nhân bản từ audio.
 
-**Kích hoạt qua tệp/email:** khách nhập tên/email, lưu .jkn-request và gửi đến thuannd@atomisystems.com. Chủ app duyệt và trả .jkn-license hoặc mã dài JKN1./JKN2.; khách chọn tệp/dán mã và Kích hoạt. Không cần máy chủ. Email hai bên tự bấm Gửi; không có OTP hoặc xác nhận tự động. Key ngắn JKN- cần dịch vụ riêng.
+**Kích hoạt qua tệp/email:** khách nhập tên/email, lưu .jkn-request và gửi đến doanthuanftu@gmail.com. Chủ app duyệt và trả .jkn-license hoặc mã dài JKN1./JKN2.; khách chọn tệp/dán mã và Kích hoạt. Không cần máy chủ. Email hai bên tự bấm Gửi; không có OTP hoặc xác nhận tự động. Key ngắn JKN- cần dịch vụ riêng.
 
 **1.5.0:** Nghe thử/Sử dụng trong Giọng của tôi; AI Model Manager cho Supertonic 3/2; xuất MP3 và giữ WAV; Expand thử nghiệm để nhập không có giới hạn ký tự cố định, tự chia phần khi tạo giọng. RAM, đĩa, thời gian và định dạng audio vẫn có giới hạn thực tế.
 
