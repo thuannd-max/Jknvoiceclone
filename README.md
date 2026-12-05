@@ -1,17 +1,19 @@
 # JKN VOICE STUDIO
 
-Kho bộ cài Windows x64. Mã nguồn, công cụ cấp key và khóa ký được giữ riêng.
+Windows x64 voice studio. [Download the latest Full / Update installers](https://github.com/thuannd-max/Jknvoiceclone/releases/latest).
 
-[Tải bản mới nhất](https://github.com/thuannd-max/Jknvoiceclone/releases/latest)
+**New install:** Full.exe includes Supertonic 3 and 10 voices for Vietnamese/English offline. **Already installed:** close the app and run Update.exe in the existing folder. Models, licenses and user data are retained. Do not download Source code to install the app.
 
-**Cài mới:** Full.exe. **Đã cài:** đóng app, chạy Update.exe vào đúng thư mục cũ. Model, bản quyền và dữ liệu được giữ. Không tải Source code để cài ứng dụng.
+**1.5.2:** Vietnamese / English interface and Dark / Light / System theme, applied immediately and remembered separately from speech settings. Choose them in Settings or the activation window. Existing scripts and voice/model selections stay intact.
 
-**1.5.1 — kích hoạt đơn giản:** mở app, sao chép mã máy gửi tới **doanthuanftu@gmail.com**. Nhận key, dán và bấm Kích hoạt; app tự vào Studio. Không cần tệp yêu cầu, OTP, máy chủ hay xác nhận thêm. Key hợp lệ đã lưu được dùng lại.
+**MCP setup:** Connections provides configuration preview/copy/export, a Claude Desktop installer that backs up existing JSON and preserves other servers, ChatGPT Desktop/Codex Command/Arguments/TOML, and a real connection test. ChatGPT web requires an authorized HTTPS endpoint or Secure MCP Tunnel; the app links the official guide. Keep Studio open before using MCP.
 
-**Full có sẵn 10 giọng Supertonic 3**, tạo tiếng Việt/Anh offline sau kích hoạt. Không cần Python/FFmpeg riêng. OmniVoice/Whisper thiết lập riêng khi cần cloning từ audio.
+**Activate:** copy your machine code, send it to **doanthuanftu@gmail.com**, paste the received key and click Activate. Valid saved licenses are reused.
 
-Giọng của tôi có Nghe thử/Sử dụng; AI Model Manager cho Supertonic 3/2; xuất MP3 và giữ WAV. **Expand · Thử nghiệm** mở trình soạn thảo lớn không giới hạn ký tự cố định, xử lý từng phần và ghép WAV. RAM, đĩa, thời gian và định dạng audio vẫn hữu hạn.
+Includes My voices Preview/Use, AI Model Manager, WAV/MP3 export and experimental Expand with no fixed character cap. RAM, disk, time and audio-format limits still apply. OmniVoice/Whisper weights are optional separate downloads.
 
-Từ 1.4.1 có thể kiểm tra/tải/cài bản mới trong Bản quyền & Cập nhật. App xác minh chữ ký JKN và SHA256 trước khi cài.
+Supertonic code: MIT; weights: OpenRAIL-M with use/redistribution conditions. OmniVoice/tokenizer have separate commercial terms. Read THIRD_PARTY and bundled licenses. App activation does not grant model rights. CPU build, no CUDA or Authenticode.
 
-Windows 10/11 x64, CPU, chưa kèm CUDA. Chưa có Authenticode. Supertonic code MIT; trọng số OpenRAIL-M có điều kiện sử dụng/phân phối. OmniVoice/tokenizer cần quyền riêng. Đọc THIRD_PARTY/giấy phép model; kích hoạt app không thay quyền model.
+## Tiếng Việt
+
+Bản 1.5.2 có giao diện Việt/Anh và Dark/Light/System theme, đổi ngay và ghi nhớ riêng với TTS. Mục Kết nối có cấu hình Claude/ChatGPT và kiểm tra MCP. Cài mới dùng Full, đã cài dùng Update; giữ model, bản quyền và dữ liệu. Email cấp key: **doanthuanftu@gmail.com**. Mã nguồn, app cấp key và khóa ký giữ riêng ở máy.
